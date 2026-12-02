@@ -1,6 +1,6 @@
 # Implementing and Measuring ML-KEM on ARMv9-A with SVE2 and SME
 
-This repository contains the artifact for our paper *"Implementing and Measuring ML-KEM on ARMv9-A with SVE2 and SME"*.
+This repository contains the artifact for our paper [Implementing and Measuring ML-KEM on ARMv9-A with SVE2 and SME](https://dl.acm.org/doi/10.1145/3863949), published in *ACM TECS* (preprint available on [IACR ePrint 2026/093](https://eprint.iacr.org/2026/093)).
 
 **Authors:**
 
